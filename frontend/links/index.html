@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HUKUMTA | Link Resmi &amp; Lokasi Kantor</title>
+  <meta name="description"
+    content="Akses cepat Website, WhatsApp Konsultasi, Instagram, TikTok, dan Lokasi Kantor HUKUMTA di Makassar.">
+  <meta property="og:title" content="HUKUMTA | Aksesibel untuk Semua">
+  <meta property="og:description"
+    content="Platform LegalTech Indonesia — Pendirian PT & CV, Perizinan OSS, dan Pendaftaran Merek. Hubungi kami sekarang.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="/assets/logo.png">
+
+  <!-- Google Fonts: Plus Jakarta Sans & Newsreader -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Newsreader:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    :root {
+      --crimson-950: #2b0607;
+      --crimson-900: #450a0c;
+      --crimson-800: #7f1517;
+      --crimson-700: #991b1e;
+      --gold-300: #f3d78a;
+      --gold-400: #e8c26a;
+      --gold-500: #c9a24d;
+      --gold-700: #8c680d;
+      --slate-900: #0f172a;
+      --slate-700: #334155;
+      --slate-600: #475569;
+      --slate-500: #64748b;
+      --slate-200: #e2e8f0;
+      --emerald-600: #059669;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: #ffffff;
+      background-color: #2b0607;
+      background-image:
+        radial-gradient(ellipse 80% 50% at 50% -10%, rgba(232, 194, 106, 0.28) 0%, transparent 65%),
+        radial-gradient(ellipse 65% 45% at 100% 35%, rgba(153, 27, 30, 0.45) 0%, transparent 70%),
+        radial-gradient(ellipse 65% 45% at 0% 80%, rgba(201, 162, 77, 0.16) 0%, transparent 70%),
+        linear-gradient(175deg, #6b0f11 0%, #3e080a 42%, #1d0405 100%);
+      background-attachment: fixed;
+      -webkit-font-smoothing: antialiased;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 28px 16px 40px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 480px;
+      position: relative;
+      z-index: 1;
+    }
+
+    /* Top utility bar */
+    .topbar {
+      display: flex;
+      justify-content: flex-end;
+      margin-bottom: 8px;
+    }
+
+    .share-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      color: #fff;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.15s ease, border-color 0.2s ease;
+    }
+
+    .share-btn:hover {
+      background: rgba(255, 255, 255, 0.18);
+      border-color: rgba(232, 194, 106, 0.65);
+    }
+
+    .share-btn:active {
+      transform: scale(0.96);
+    }
+
+    /* Profile header */
+    .profile {
+      text-align: center;
+      margin-bottom: 26px;
+    }
+
+    .logo-wrap {
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 16px;
+      border-radius: 26px;
+      padding: 12px;
+      background: #ffffff;
+      border: 3px solid var(--gold-400);
+      box-shadow:
+        0 14px 36px rgba(0, 0, 0, 0.35),
+        0 0 0 6px rgba(232, 194, 106, 0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .logo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .logo-fallback {
+      font-family: 'Newsreader', serif;
+      font-size: 40px;
+      font-weight: 700;
+      color: var(--crimson-800);
+    }
+
+    .brand-title {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      margin: 0;
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+    }
+
+    .verified-badge {
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      background: var(--gold-400);
+      color: #2b1800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .tagline {
+      margin: 6px 0 10px;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: var(--gold-400);
+    }
+
+    .bio {
+      margin: 0 auto;
+      max-width: 380px;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: rgba(255, 255, 255, 0.85);
+      font-weight: 500;
+    }
+
+    /* Links list */
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+
+    .link-card {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      width: 100%;
+      padding: 13px 16px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.97);
+      color: var(--slate-900);
+      text-decoration: none;
+      border: 1.5px solid rgba(255, 255, 255, 0.65);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.24);
+      transition: transform 0.18s ease, box-shadow 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+      font-family: inherit;
+      text-align: left;
+      cursor: pointer;
+    }
+
+    .link-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--gold-400);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.34);
+    }
+
+    .link-card:active {
+      transform: scale(0.985);
+    }
+
+    .link-card.primary {
+      background: linear-gradient(135deg, #f3d78a 0%, #c9a24d 100%);
+      border-color: #f9e8b8;
+      color: #241600;
+    }
+
+    .link-card.primary .link-sub {
+      color: rgba(36, 22, 0, 0.78);
+    }
+
+    .link-card.primary .link-arrow {
+      color: #241600;
+      background: rgba(36, 22, 0, 0.1);
+    }
+
+    .link-card.is-coming-soon {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1.5px dashed rgba(232, 194, 106, 0.45);
+      color: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      box-shadow: none;
+    }
+
+    .link-card.is-coming-soon:hover {
+      border-color: rgba(232, 194, 106, 0.8);
+      background: rgba(255, 255, 255, 0.16);
+      transform: translateY(-1px);
+    }
+
+    .link-card.is-coming-soon .link-sub {
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    .icon-box {
+      width: 46px;
+      height: 46px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      color: #ffffff;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    }
+
+    .icon-web {
+      background: linear-gradient(135deg, #7f1517 0%, #450a0c 100%);
+      color: var(--gold-300);
+    }
+
+    .icon-wa {
+      background: linear-gradient(135deg, #25d366 0%, #128c7e 100%);
+    }
+
+    .icon-ig {
+      background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    }
+
+    .icon-tiktok {
+      background: #0f0f0f;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+
+    .icon-map {
+      background: linear-gradient(135deg, #ea4335 0%, #b31412 100%);
+    }
+
+    .link-body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .link-title {
+      display: block;
+      font-size: 15px;
+      font-weight: 800;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+    }
+
+    .link-sub {
+      display: block;
+      margin-top: 2px;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--slate-500);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .link-arrow {
+      width: 30px;
+      height: 30px;
+      border-radius: 999px;
+      background: #f1f5f9;
+      color: var(--slate-600);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .badge-soon {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 10px;
+      border-radius: 999px;
+      background: rgba(232, 194, 106, 0.22);
+      border: 1px solid rgba(232, 194, 106, 0.5);
+      color: var(--gold-300);
+      font-size: 10.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    /* Section divider */
+    .section-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 22px 0 10px;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: rgba(232, 194, 106, 0.92);
+    }
+
+    .section-label::before,
+    .section-label::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(232, 194, 106, 0.45), transparent);
+    }
+
+    /* Map Card */
+    .map-card {
+      background: rgba(255, 255, 255, 0.98);
+      border-radius: 24px;
+      border: 1.5px solid rgba(232, 194, 106, 0.55);
+      overflow: hidden;
+      box-shadow: 0 16px 38px rgba(0, 0, 0, 0.34);
+      color: var(--slate-900);
+    }
+
+    .map-frame-wrap {
+      position: relative;
+      width: 100%;
+      height: 250px;
+      background: #e2e8f0;
+    }
+
+    .map-frame-wrap iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    .map-content {
+      padding: 16px 18px 18px;
+    }
+
+    .map-header {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .map-header .icon-box {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+    }
+
+    .map-title {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--slate-900);
+    }
+
+    .map-address {
+      margin: 4px 0 0;
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: var(--slate-600);
+      font-weight: 500;
+    }
+
+    .map-actions {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 8px;
+    }
+
+    .btn-maps {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 16px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, #7f1517 0%, #570a0c 100%);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 700;
+      box-shadow: 0 6px 16px rgba(127, 21, 23, 0.28);
+      transition: transform 0.15s ease, filter 0.2s ease;
+    }
+
+    .btn-maps:hover {
+      filter: brightness(1.08);
+      transform: translateY(-1px);
+    }
+
+    .btn-maps:active {
+      transform: scale(0.98);
+    }
+
+    .btn-copy-addr {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      border: 1.5px solid var(--slate-200);
+      background: #f8fafc;
+      color: var(--slate-700);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.18s ease, border-color 0.18s ease, color 0.18s ease;
+    }
+
+    .btn-copy-addr:hover {
+      background: #f1f5f9;
+      border-color: var(--gold-500);
+      color: var(--slate-900);
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: 26px;
+      text-align: center;
+      color: rgba(255, 255, 255, 0.6);
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    .social-row {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .social-dot {
+      width: 38px;
+      height: 38px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: #fff;
+      text-decoration: none;
+      transition: background 0.18s ease, transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .social-dot:hover {
+      background: rgba(232, 194, 106, 0.25);
+      border-color: var(--gold-400);
+      transform: translateY(-2px);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 22px;
+      transform: translateX(-50%) translateY(16px);
+      background: rgba(15, 23, 42, 0.94);
+      color: #fff;
+      border: 1px solid rgba(232, 194, 106, 0.45);
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.35);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+      z-index: 50;
+      white-space: nowrap;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+    <!-- Top Share Bar -->
+    <div class="topbar">
+      <button type="button" class="share-btn" id="shareBtn" aria-label="Bagikan halaman ini">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="18" cy="5" r="3" />
+          <circle cx="6" cy="12" r="3" />
+          <circle cx="18" cy="19" r="3" />
+          <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" />
+          <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
+        </svg>
+        <span>Bagikan</span>
+      </button>
+    </div>
+
+    <!-- Profile Card -->
+    <header class="profile">
+      <div class="logo-wrap">
+        <img src="/assets/logo.png" alt="Logo HUKUMTA"
+          onerror="this.outerHTML='<span class=&quot;logo-fallback&quot;>H</span>'">
+      </div>
+      <h1 class="brand-title">
+        <span>HUKUMTA</span>
+        <span class="verified-badge" title="Akun Resmi HUKUMTA">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12" />
+          </svg>
+        </span>
+      </h1>
+      <p class="tagline">Aksesibel untuk Semua</p>
+      <p class="bio">Solusi Legalitas Usaha, Pendirian PT &amp; CV, Perizinan OSS, dan Pendaftaran Merek di Indonesia.</p>
+    </header>
+
+    <!-- Primary Links -->
+    <section class="links" aria-label="Tautan Resmi HUKUMTA">
+      <!-- 1. Website -->
+      <a href="/" class="link-card primary">
+        <span class="icon-box icon-web">
+          <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"
+            stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10" />
+            <line x1="2" y1="12" x2="22" y2="12" />
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+          </svg>
+        </span>
+        <span class="link-body">
+          <span class="link-title">Website Resmi HUKUMTA</span>
+          <span class="link-sub">Layanan legalitas, Cek PT, Merek &amp; KBLI</span>
+        </span>
+        <span class="link-arrow">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+            stroke-linecap="round" stroke-linejoin="round">
+            <line x1="7" y1="17" x2="17" y2="7" />
+            <polyline points="7 7 17 7 17 17" />
+          </svg>
+        </span>
+      </a>
+
+      <!-- 2. WhatsApp Admin (1 opsi, nomor menyusul — isi WHATSAPP_URL di script bawah) -->
+      <button type="button" id="whatsappBtn" class="link-card is-coming-soon" aria-disabled="true">
+        <span class="icon-box" style="background: transparent; box-shadow: none; padding: 2px;">
+          <img src="/assets/wa-logo.png" alt="WhatsApp" style="width: 100%; height: 100%; object-fit: contain; display: block;">
+        </span>
+        <span class="link-body">
+          <span class="link-title">WhatsApp Admin</span>
+          <span class="link-sub">Nomor admin akan segera diperbarui</span>
+        </span>
+        <span class="badge-soon">Menyusul</span>
+      </button>
+
+      <!-- 4. Instagram -->
+      <a href="https://www.instagram.com/hukumta/" target="_blank" rel="noopener noreferrer" class="link-card">
+        <span class="icon-box icon-ig">
+          <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"
+            stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+          </svg>
+        </span>
+        <span class="link-body">
+          <span class="link-title">Instagram @hukumta</span>
+          <span class="link-sub">Edukasi hukum &amp; update terbaru</span>
+        </span>
+        <span class="link-arrow">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+            stroke-linecap="round" stroke-linejoin="round">
+            <line x1="7" y1="17" x2="17" y2="7" />
+            <polyline points="7 7 17 7 17 17" />
+          </svg>
+        </span>
+      </a>
+
+      <!-- 5. TikTok (link menyusul — isi TIKTOK_URL di script bawah saat link sudah siap) -->
+      <button type="button" id="tiktokBtn" class="link-card is-coming-soon" aria-disabled="true">
+        <span class="icon-box icon-tiktok">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
+          </svg>
+        </span>
+        <span class="link-body">
+          <span class="link-title">TikTok HUKUMTA</span>
+          <span class="link-sub" id="tiktokSub">Tautan akan segera ditambahkan</span>
+        </span>
+        <span class="badge-soon" id="tiktokBadge">Menyusul</span>
+      </button>
+    </section>
+
+    <!-- Lokasi & Google Maps Embed -->
+    <div class="section-label">Lokasi Kantor</div>
+
+    <section class="map-card" aria-label="Lokasi Kantor HUKUMTA di Google Maps">
+      <div class="map-frame-wrap">
+        <iframe
+          title="Peta Lokasi Kantor HUKUMTA Makassar"
+          src="https://www.google.com/maps?q=-5.0985903,119.525018&hl=id&z=17&output=embed"
+          loading="lazy"
+          allowfullscreen
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <div class="map-content">
+        <div class="map-header">
+          <span class="icon-box icon-map">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+          </span>
+          <div>
+            <h2 class="map-title">Kantor HUKUMTA Makassar</h2>
+            <p class="map-address" id="officeAddress">
+              Jl. Daeng Ramang, Perum. Permata Sudiang Raya Blok L6, No. 17, Kel. Laikang, Kec. Biringkanaya, Kota Makassar, Sulawesi Selatan
+            </p>
+          </div>
+        </div>
+        <div class="map-actions">
+          <a href="https://maps.app.goo.gl/4bMEUnBKCmas8txTA" target="_blank" rel="noopener noreferrer" class="btn-maps">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="3 11 22 2 13 21 11 13 3 11" />
+            </svg>
+            <span>Buka di Google Maps</span>
+          </a>
+          <button type="button" class="btn-copy-addr" id="copyAddressBtn" aria-label="Salin alamat kantor">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+            </svg>
+            <span>Salin</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="social-row">
+        <a href="mailto:hukumta.unhas@gmail.com" class="social-dot" aria-label="Email HUKUMTA" title="Email">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+            <polyline points="22,6 12,13 2,6" />
+          </svg>
+        </a>
+        <a href="https://www.instagram.com/hukumta/" target="_blank" rel="noopener noreferrer" class="social-dot"
+          aria-label="Instagram HUKUMTA" title="Instagram">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+          </svg>
+        </a>
+        <a href="#whatsappBtn" id="footerWaBtn" class="social-dot"
+          aria-label="WhatsApp HUKUMTA" title="WhatsApp">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86.173.086.275.072.376-.044.101-.116.433-.506.549-.68.116-.173.231-.145.39-.086s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12 0 2.175.58 4.218 1.597 5.986l-1.605 5.856 6.035-1.583c1.705.93 3.655 1.47 5.728 1.47 6.627 0 12-5.373 12-12s-5.373-12-12-12z" />
+          </svg>
+        </a>
+        <a href="https://maps.app.goo.gl/4bMEUnBKCmas8txTA" target="_blank" rel="noopener noreferrer" class="social-dot"
+          aria-label="Lokasi HUKUMTA" title="Google Maps">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+            <circle cx="12" cy="10" r="3" />
+          </svg>
+        </a>
+      </div>
+      <p>&copy; 2026 HUKUMTA Technology Indonesia</p>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    // Tempel link WhatsApp & TikTok resmi HUKUMTA di sini nanti
+    // Contoh: "https://wa.me/628xxxxxxxxxx?text=Halo%20HUKUMTA"
+    const WHATSAPP_URL = "";
+    // Contoh: "https://www.tiktok.com/@hukumta"
+    const TIKTOK_URL = "";
+
+    const toastEl = document.getElementById('toast');
+    let toastTimer = null;
+
+    function showToast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2400);
+    }
+
+    async function copyText(text, successMsg) {
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast(successMsg);
+      } catch (_) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        showToast(successMsg);
+      }
+    }
+
+    // Aktifkan tombol WhatsApp otomatis jika WHATSAPP_URL sudah diisi
+    const whatsappBtn = document.getElementById('whatsappBtn');
+    const footerWaBtn = document.getElementById('footerWaBtn');
+    if (WHATSAPP_URL) {
+      const waLink = document.createElement('a');
+      waLink.href = WHATSAPP_URL;
+      waLink.target = '_blank';
+      waLink.rel = 'noopener noreferrer';
+      waLink.className = 'link-card';
+      waLink.innerHTML = `
+        <span class="icon-box" style="background: transparent; box-shadow: none; padding: 2px;">
+          <img src="/assets/wa-logo.png" alt="WhatsApp" style="width: 100%; height: 100%; object-fit: contain; display: block;">
+        </span>
+        <span class="link-body">
+          <span class="link-title">WhatsApp Admin</span>
+          <span class="link-sub">Konsultasi &amp; layanan pelanggan</span>
+        </span>
+        <span class="link-arrow">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="7" y1="17" x2="17" y2="7"/>
+            <polyline points="7 7 17 7 17 17"/>
+          </svg>
+        </span>
+      `;
+      whatsappBtn.replaceWith(waLink);
+      if (footerWaBtn) {
+        footerWaBtn.href = WHATSAPP_URL;
+        footerWaBtn.target = '_blank';
+        footerWaBtn.rel = 'noopener noreferrer';
+      }
+    } else {
+      whatsappBtn.addEventListener('click', () => {
+        showToast('Nomor WhatsApp admin akan segera diperbarui!');
+      });
+      footerWaBtn?.addEventListener('click', (e) => {
+        e.preventDefault();
+        showToast('Nomor WhatsApp admin akan segera diperbarui!');
+      });
+    }
+
+    // Aktifkan tombol TikTok otomatis jika TIKTOK_URL sudah diisi
+    const tiktokBtn = document.getElementById('tiktokBtn');
+    if (TIKTOK_URL) {
+      const link = document.createElement('a');
+      link.href = TIKTOK_URL;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.className = 'link-card';
+      link.innerHTML = `
+        <span class="icon-box icon-tiktok">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+          </svg>
+        </span>
+        <span class="link-body">
+          <span class="link-title">TikTok HUKUMTA</span>
+          <span class="link-sub">Konten edukasi hukum singkat</span>
+        </span>
+        <span class="link-arrow">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="7" y1="17" x2="17" y2="7"/>
+            <polyline points="7 7 17 7 17 17"/>
+          </svg>
+        </span>
+      `;
+      tiktokBtn.replaceWith(link);
+    } else {
+      tiktokBtn.addEventListener('click', () => {
+        showToast('Link TikTok HUKUMTA segera hadir!');
+      });
+    }
+
+    // Salin alamat
+    document.getElementById('copyAddressBtn').addEventListener('click', () => {
+      const addr = document.getElementById('officeAddress').textContent.replace(/\s+/g, ' ').trim();
+      copyText(addr, 'Alamat kantor berhasil disalin!');
+    });
+
+    // Bagikan halaman
+    document.getElementById('shareBtn').addEventListener('click', async () => {
+      const shareData = {
+        title: 'HUKUMTA | Link Resmi',
+        text: 'Akses cepat Website, WhatsApp, Instagram, dan Lokasi Kantor HUKUMTA.',
+        url: window.location.href
+      };
+      if (navigator.share) {
+        try {
+          await navigator.share(shareData);
+          return;
+        } catch (_) {
+          // User membatalkan atau browser tidak mendukung
+        }
+      }
+      copyText(window.location.href, 'Tautan halaman berhasil disalin!');
+    });
+  </script>
+</body>
+
+</html>

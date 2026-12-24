@@ -207,7 +207,7 @@ export function renderNavbar(activePath = '/') {
           </a>
           <a href="#/kontak" class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-semibold ${activePath === '/kontak' ? 'bg-crimson-50 text-crimson-800' : 'text-slate-700 hover:bg-slate-50'}">
             <i data-lucide="map-pin" class="w-4 h-4"></i>
-            <span>Kontak &amp; Kantor SCBD</span>
+            <span>Kontak &amp; Lokasi</span>
           </a>
         </div>
       </div>

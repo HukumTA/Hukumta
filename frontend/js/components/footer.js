@@ -117,7 +117,7 @@ export function renderFooter() {
                 <i data-lucide="map-pin" class="w-5 h-5 text-crimson-500 shrink-0 mt-0.5"></i>
                 <span class="leading-relaxed">
                   <strong class="text-white block mb-0.5">Pusat Operasional HUKUMTA</strong>
-                  Jl. Perintis Kemerdekaan Km. 10, Tamalanrea Indah, Kec. Tamalanrea, Kota Makassar, Sulawesi Selatan 90245
+                  Jl. Daeng Ramang, Perum. Permata Sudiang Raya Blok L6, No. 17, Kel. Laikang, Kec. Biringkanaya, Kota Makassar, Sulawesi Selatan
                 </span>
               </li>
               <li class="flex items-center gap-3">
@@ -126,7 +126,7 @@ export function renderFooter() {
               </li>
               <li class="flex items-center gap-3">
                 <i data-lucide="instagram" class="w-5 h-5 text-crimson-500 shrink-0"></i>
-                <a href="https://www.instagram.com/hukumta?jplx=YTV2ZnplbnNwemtu" target="_blank" rel="noopener noreferrer" class="text-[#E8C26A] hover:underline underline-offset-4 transition-colors inline-flex items-center gap-1.5">
+                <a href="https://www.instagram.com/hukumta/" target="_blank" rel="noopener noreferrer" class="text-[#E8C26A] hover:underline underline-offset-4 transition-colors inline-flex items-center gap-1.5">
                   <span>@hukumta</span>
                   <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
                 </a>
@@ -138,8 +138,7 @@ export function renderFooter() {
                   </svg>
                 </div>
                 <div class="flex flex-col space-y-1.5">
-                  <a href="https://wa.me/6285398049013" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition-colors">+62 853-9804-9013 a/n Mira</a>
-                  <a href="https://wa.me/6282192780980" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition-colors">+62 821-9278-0980 a/n Owen</a>
+                  <span class="text-slate-300">WhatsApp Admin (Segera Hadir)</span>
                 </div>
               </li>
             </ul>

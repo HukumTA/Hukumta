@@ -4,9 +4,9 @@
 
 const HERO_IMAGE = "assets/hero.jpg";
 
-const ADDRESS = "Jl. Perintis Kemerdekaan Km. 10, Tamalanrea Indah, Kecamatan Tamalanrea, Kota Makassar, Sulawesi Selatan 90245";
-const MAP_EMBED = `https://www.google.com/maps?q=Universitas+Hasanuddin+Makassar&output=embed`;
-const MAP_LINK = `https://www.google.com/maps/search/?api=1&query=Universitas+Hasanuddin+Makassar`;
+const ADDRESS = "Jl. Daeng Ramang, Perum. Permata Sudiang Raya Blok L6, No. 17, Kel. Laikang, Kec. Biringkanaya, Kota Makassar, Sulawesi Selatan";
+const MAP_EMBED = `https://www.google.com/maps?q=-5.0985903,119.525018&hl=id&z=17&output=embed`;
+const MAP_LINK = `https://maps.app.goo.gl/4bMEUnBKCmas8txTA`;
 
 const SERVICES = [
   {
@@ -207,19 +207,19 @@ export function renderTentangView() {
               <span class="text-xs text-crimson-800 uppercase font-bold tracking-wider">Pusat Operasional</span>
               <h3 class="font-serif text-2xl sm:text-3xl text-slate-900 font-bold">Berpusat di Makassar, Terhubung ke Seluruh Indonesia</h3>
               <p class="text-base text-slate-700 leading-relaxed">
-                HUKUMTA berpusat di kawasan akademik Universitas Hasanuddin. Beralamat di <strong>${ADDRESS}</strong>.
+                HUKUMTA berpusat di Kota Makassar dan melayani klien di seluruh Indonesia. Beralamat di <strong>${ADDRESS}</strong>.
               </p>
               <div class="pt-4">
                 <a href="${MAP_LINK}" target="_blank" rel="noopener noreferrer"
                    class="inline-flex items-center gap-2 rounded-full bg-slate-900 text-white text-sm font-semibold px-6 py-3 hover:bg-slate-800 transition-colors">
                   <i data-lucide="map-pin" class="w-4 h-4"></i>
-                  Lihat Peta
+                  Buka di Google Maps
                 </a>
               </div>
             </div>
             <div class="lg:col-span-6">
               <div class="rounded-2xl overflow-hidden shadow-md h-72 border border-slate-200">
-                <iframe src="${MAP_EMBED}" class="w-full h-full border-0" loading="lazy"></iframe>
+                <iframe title="Peta Lokasi Kantor HUKUMTA Makassar" src="${MAP_EMBED}" class="w-full h-full border-0" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
               </div>
             </div>
           </div>

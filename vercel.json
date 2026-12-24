@@ -7,6 +7,14 @@
       "destination": "/api/index.js"
     },
     {
+      "source": "/links",
+      "destination": "/links/index.html"
+    },
+    {
+      "source": "/links/",
+      "destination": "/links/index.html"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }

@@ -38,8 +38,8 @@ export function renderKontakView() {
                       <i data-lucide="building-2" class="w-6 h-6"></i>
                     </div>
                     <div>
-                      <h5 class="text-base text-slate-900 font-bold">Kawasan Kampus Universitas Hasanuddin</h5>
-                      <p class="mt-0.5 leading-relaxed">Jl. Perintis Kemerdekaan Km. 10, Tamalanrea Indah, Kec. Tamalanrea, Kota Makassar, Sulawesi Selatan 90245</p>
+                      <h5 class="text-base text-slate-900 font-bold">Kantor HUKUMTA Makassar</h5>
+                      <p class="mt-0.5 leading-relaxed">Jl. Daeng Ramang, Perum. Permata Sudiang Raya Blok L6, No. 17, Kel. Laikang, Kec. Biringkanaya, Kota Makassar, Sulawesi Selatan</p>
                     </div>
                   </div>
 
@@ -48,13 +48,8 @@ export function renderKontakView() {
                       <i data-lucide="phone-call" class="w-6 h-6"></i>
                     </div>
                     <div>
-                      <h5 class="text-base text-slate-900 font-bold">Telepon &amp; WhatsApp</h5>
-                      <p class="mt-0.5">
-                        <a href="https://wa.me/6285398049013?text=Halo%20HUKUMTA,%20saya%20ingin%20berkonsultasi" target="_blank" rel="noopener noreferrer" class="hover:text-crimson-800 transition-colors">+62 853-9804-9013 a/n Mira</a>
-                      </p>
-                      <p class="mt-0.5">
-                        <a href="https://wa.me/6282192780980?text=Halo%20HUKUMTA,%20saya%20ingin%20berkonsultasi" target="_blank" rel="noopener noreferrer" class="hover:text-crimson-800 transition-colors">+62 821-9278-0980 a/n Owen</a>
-                      </p>
+                      <h5 class="text-base text-slate-900 font-bold">WhatsApp Admin</h5>
+                      <p class="mt-0.5 text-slate-500">Nomor WhatsApp admin akan segera diperbarui.</p>
                     </div>
                   </div>
 
@@ -77,7 +72,7 @@ export function renderKontakView() {
                     <div>
                       <h5 class="text-base text-slate-900 font-bold">Instagram</h5>
                       <p class="mt-1">
-                        <a href="https://www.instagram.com/hukumta?jplx=YTV2ZnplbnNwemtu" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-crimson-800 hover:text-crimson-900 font-bold underline decoration-crimson-300 hover:decoration-crimson-800 underline-offset-4 transition-colors">
+                        <a href="https://www.instagram.com/hukumta/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-crimson-800 hover:text-crimson-900 font-bold underline decoration-crimson-300 hover:decoration-crimson-800 underline-offset-4 transition-colors">
                           <span>@hukumta</span>
                           <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
                         </a>
@@ -97,21 +92,32 @@ export function renderKontakView() {
                   </div>
                 </div>
 
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                  <a href="https://wa.me/6285398049013?text=Halo%20HUKUMTA,%20saya%20ingin%20berkonsultasi" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-full px-5 py-3.5 bg-crimson-800 hover:bg-crimson-900 text-white text-sm font-bold rounded-full shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all">
-                    <span>Chat WA (Mira)</span>
-                    <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
-                  </a>
-                  <a href="https://wa.me/6282192780980?text=Halo%20HUKUMTA,%20saya%20ingin%20berkonsultasi" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-full px-5 py-3.5 bg-slate-900 hover:bg-slate-800 text-white text-sm font-bold rounded-full shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all">
-                    <span>Chat WA (Owen)</span>
+                <div>
+                  <a href="#/konsultasi" class="inline-flex items-center justify-center w-full px-5 py-3.5 bg-crimson-800 hover:bg-crimson-900 text-white text-sm font-bold rounded-full shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all">
+                    <span>Konsultasi Online</span>
                     <i data-lucide="arrow-right" class="w-4 h-4 ml-2"></i>
                   </a>
                 </div>
               </div>
 
-              <!-- Foto kantor: otomatis disembunyikan kalau file belum ada -->
-              <div id="kontakPhotoCard" class="rounded-[2rem] overflow-hidden shadow-lg border border-slate-200 h-64 bg-slate-900">
-                <img src="assets/kontak.jpg" alt="Kantor HUKUMTA Makassar" class="w-full h-full object-cover" onerror="document.getElementById('kontakPhotoCard').style.display='none';">
+              <!-- Google Maps Embed -->
+              <div class="rounded-[2rem] overflow-hidden shadow-lg border border-slate-200 bg-white">
+                <div class="h-64 w-full bg-slate-200">
+                  <iframe
+                    title="Peta Lokasi Kantor HUKUMTA Makassar"
+                    src="https://www.google.com/maps?q=-5.0985903,119.525018&hl=id&z=17&output=embed"
+                    class="w-full h-full border-0"
+                    loading="lazy"
+                    allowfullscreen
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+                <div class="p-4 flex items-center justify-between gap-3 bg-white border-t border-slate-100">
+                  <span class="text-xs font-semibold text-slate-600 leading-snug">Perum. Permata Sudiang Raya Blok L6, No. 17, Makassar</span>
+                  <a href="https://maps.app.goo.gl/4bMEUnBKCmas8txTA" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2 bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold rounded-full shrink-0 transition-colors">
+                    <i data-lucide="map-pin" class="w-3.5 h-3.5"></i>
+                    <span>Buka Maps</span>
+                  </a>
+                </div>
               </div>
             </div>
 
